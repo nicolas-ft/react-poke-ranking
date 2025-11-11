@@ -1,0 +1,109 @@
+.section {
+	@include common-value(--borderRadius, 8);
+	h2 {
+		@include common-value(margin-bottom, 10);
+	}
+	.block + .block{
+		@include common-value(margin-top, 15);
+	}
+	h3 {
+		@include common-value(font-size, 14);
+		@include common-value(margin-bottom, 3);
+	}
+	span[class="error"]{
+		color: var(--red);
+		font-weight: 500;
+		line-height: 1.2;
+		@include common-value(font-size, 12);
+	}
+	footer {
+		@include common-value(margin-top, 20);
+		p {
+			text-align: center;
+			button {
+				display: inline;
+				text-align: center;
+				font-weight: 500;
+				@include common-value(font-size, 14);
+			}
+		}
+	}
+
+
+	input[type="text"],
+	input[type="email"],
+	input[type="password"]{
+		display: block;
+		width: 100%;
+		border: solid var(--borderWidth) var(--pokeBlue);
+		font-weight: 400;
+		border-radius: var(--borderRadius);
+		@include common-value(font-size, 16);
+
+		@include common-value(--borderWidth, 2);
+		@include common-value(padding-inline, 5);
+		@include common-value(padding-block, 2);
+	}
+}
+
+.button {
+	background-color: var(--pokeBlue);
+	border-radius: 100vh;
+	width: 100%;
+	text-align: center;
+	display: block;
+	color: white;
+	@include common-value(font-size, 16);
+	@include common-value(padding-inline, 8);
+	@include common-value(padding-block, 5);
+	&[disabled] {
+		background-color: color(from var(--pokeBlue) srgb r g b / 0.5);
+	}
+}
+
+.pwBlock {
+	display: grid;
+	grid-template-columns: 1fr auto;
+	input[type="password"],
+	input[type="text"] {
+		border-radius: var(--borderRadius) 0 0 var(--borderRadius);
+	}
+	button {
+		aspect-ratio: 1 / 1;
+		background-color: blue;
+		border-radius: 0 var(--borderRadius) var(--borderRadius) 0;
+	}
+}
+
+.partner {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+
+	li {
+		aspect-ratio: 1 / 1;
+		label {
+			--shadowColor: transparent;
+			box-shadow: inset 0 0  0 2px var(--shadowColor);
+			aspect-ratio: 1 / 1;
+			border-radius: 8px;
+			display: block;
+			overflow: hidden;
+			cursor: pointer;
+			transition: border-color 0.2s;
+			&:hover {
+				--shadowColor: color(from var(--pokeBlue) srgb r g b / 0.5)
+			}
+			input {
+				display: block;
+			}
+			img {
+				width: 100%;
+				transform: scale(1.3);
+				image-rendering: pixelated;
+			}
+		}
+	}
+	li[class="is-current"] label{
+		--shadowColor: var(--pokeBlue);
+	}
+}

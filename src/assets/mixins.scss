@@ -1,0 +1,24 @@
+$MQ_BREAKPOINT: 767px;
+
+// SMART PHONE
+@mixin mq-sp {
+	@media screen and (max-width: #{$MQ_BREAKPOINT}){
+    @content;
+  }
+}
+
+// PC
+@mixin mq-pc {
+	@media not screen and (max-width: #{$MQ_BREAKPOINT}){
+    @content;
+  }
+}
+
+@mixin common-value($property, $size) {
+  @include mq-pc {
+    #{$property}: $size + px;
+  }
+  @include mq-sp {
+		#{$property}: min(#{$size + px}, #{calc($size / 3.75)}vw);
+  }
+}

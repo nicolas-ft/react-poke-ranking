@@ -1,0 +1,2794 @@
+[
+	{
+		"name": "bulbasaur",
+		"url": "https://pokeapi.co/api/v2/pokemon/1/",
+		"id": 1,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/1.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/1.gif"
+		},
+		"types": [
+			{
+				"en": "grass",
+				"ja": "くさ"
+			},
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Bulbasaur",
+			"ja": "フシギダネ"
+		},
+		"descriptions": {
+			"en": "A strange seed was planted on its back at birth. The plant sprouts and grows with this POKéMON.",
+			"ja": "生まれたときから背中に不思議なタネが植えてあって体とともに育つという。"
+		}
+	},
+	{
+		"name": "ivysaur",
+		"url": "https://pokeapi.co/api/v2/pokemon/2/",
+		"id": 2,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/2.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/2.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/2.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/2.gif"
+		},
+		"types": [
+			{
+				"en": "grass",
+				"ja": "くさ"
+			},
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Ivysaur",
+			"ja": "フシギソウ"
+		},
+		"descriptions": {
+			"en": "When the bulb on its back grows large, it appears to lose the ability to stand on its hind legs.",
+			"ja": "つぼみが背中についていて養分を吸収していくと大きな花が咲くという。"
+		}
+	},
+	{
+		"name": "venusaur",
+		"url": "https://pokeapi.co/api/v2/pokemon/3/",
+		"id": 3,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/3.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/3.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/3.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/3.gif"
+		},
+		"types": [
+			{
+				"en": "grass",
+				"ja": "くさ"
+			},
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Venusaur",
+			"ja": "フシギバナ"
+		},
+		"descriptions": {
+			"en": "The plant blooms when it is absorbing solar energy. It stays on the move to seek sunlight.",
+			"ja": "大きな花びらを広げ太陽の光を浴びていると体に元気がみなぎっていく。"
+		}
+	},
+	{
+		"name": "charmander",
+		"url": "https://pokeapi.co/api/v2/pokemon/4/",
+		"id": 4,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/4.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/4.gif"
+		},
+		"types": [
+			{
+				"en": "fire",
+				"ja": "ほのお"
+			}
+		],
+		"names": {
+			"en": "Charmander",
+			"ja": "ヒトカゲ"
+		},
+		"descriptions": {
+			"en": "Obviously prefers hot places. When it rains, steam is said to spout from the tip of its tail.",
+			"ja": "尻尾の炎はヒトカゲの生命力の証。元気だとさかんに燃えさかる。"
+		}
+	},
+	{
+		"name": "charmeleon",
+		"url": "https://pokeapi.co/api/v2/pokemon/5/",
+		"id": 5,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/5.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/5.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/5.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/5.gif"
+		},
+		"types": [
+			{
+				"en": "fire",
+				"ja": "ほのお"
+			}
+		],
+		"names": {
+			"en": "Charmeleon",
+			"ja": "リザード"
+		},
+		"descriptions": {
+			"en": "When it swings its burning tail, it elevates the temperature to unbearably high levels.",
+			"ja": "尻尾を振り回して相手をなぎ倒し鋭いツメでズタズタにひきさいてしまう。"
+		}
+	},
+	{
+		"name": "charizard",
+		"url": "https://pokeapi.co/api/v2/pokemon/6/",
+		"id": 6,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/6.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/6.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/6.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/6.gif"
+		},
+		"types": [
+			{
+				"en": "fire",
+				"ja": "ほのお"
+			},
+			{
+				"en": "flying",
+				"ja": "ひこう"
+			}
+		],
+		"names": {
+			"en": "Charizard",
+			"ja": "リザードン"
+		},
+		"descriptions": {
+			"en": "Spits fire that is hot enough to melt boulders. Known to cause forest fires unintentionally.",
+			"ja": "口から灼熱の炎を吐き出すとき尻尾の先はより赤く激しく燃え上がる。"
+		}
+	},
+	{
+		"name": "squirtle",
+		"url": "https://pokeapi.co/api/v2/pokemon/7/",
+		"id": 7,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/7.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/7.gif"
+		},
+		"types": [
+			{
+				"en": "water",
+				"ja": "みず"
+			}
+		],
+		"names": {
+			"en": "Squirtle",
+			"ja": "ゼニガメ"
+		},
+		"descriptions": {
+			"en": "After birth, its back swells and hardens into a shell. Powerfully sprays foam from its mouth.",
+			"ja": "甲羅に閉じこもり身を守る。相手のすきを見逃さず水を噴き出して反撃する。"
+		}
+	},
+	{
+		"name": "wartortle",
+		"url": "https://pokeapi.co/api/v2/pokemon/8/",
+		"id": 8,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/8.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/8.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/8.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/8.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/8.gif"
+		},
+		"types": [
+			{
+				"en": "water",
+				"ja": "みず"
+			}
+		],
+		"names": {
+			"en": "Wartortle",
+			"ja": "カメール"
+		},
+		"descriptions": {
+			"en": "Often hides in water to stalk unwary prey. For swimming fast, it moves its ears to maintain balance.",
+			"ja": "ポカンと頭をたたかれるとき甲羅に引っこんで避ける。でもちょっとだけ尻尾が出ているよ。"
+		}
+	},
+	{
+		"name": "blastoise",
+		"url": "https://pokeapi.co/api/v2/pokemon/9/",
+		"id": 9,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/9.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/9.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/9.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/9.gif"
+		},
+		"types": [
+			{
+				"en": "water",
+				"ja": "みず"
+			}
+		],
+		"names": {
+			"en": "Blastoise",
+			"ja": "カメックス"
+		},
+		"descriptions": {
+			"en": "A brutal POKéMON with pressurized water jets on its shell. They are used for high speed tackles.",
+			"ja": "体が重たくのしかかって相手を気絶させる。ピンチのときは殻に隠れる。"
+		}
+	},
+	{
+		"name": "caterpie",
+		"url": "https://pokeapi.co/api/v2/pokemon/10/",
+		"id": 10,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/10.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/10.gif"
+		},
+		"types": [
+			{
+				"en": "bug",
+				"ja": "むし"
+			}
+		],
+		"names": {
+			"en": "Caterpie",
+			"ja": "キャタピー"
+		},
+		"descriptions": {
+			"en": "Its short feet are tipped with suction pads that enable it to tirelessly climb slopes and walls.",
+			"ja": "頭の触覚から強烈なにおいを出して敵を追い払い身を守る。"
+		}
+	},
+	{
+		"name": "metapod",
+		"url": "https://pokeapi.co/api/v2/pokemon/11/",
+		"id": 11,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/11.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/11.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/11.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/11.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/11.gif"
+		},
+		"types": [
+			{
+				"en": "bug",
+				"ja": "むし"
+			}
+		],
+		"names": {
+			"en": "Metapod",
+			"ja": "トランセル"
+		},
+		"descriptions": {
+			"en": "This POKéMON is vulnerable to attack while its shell is soft, exposing its weak and tender body.",
+			"ja": "鋼鉄のように硬い殻でやわらかい中身を守っている。進化するまでじっと耐えている。"
+		}
+	},
+	{
+		"name": "butterfree",
+		"url": "https://pokeapi.co/api/v2/pokemon/12/",
+		"id": 12,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/12.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/12.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/12.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/12.gif"
+		},
+		"types": [
+			{
+				"en": "bug",
+				"ja": "むし"
+			},
+			{
+				"en": "flying",
+				"ja": "ひこう"
+			}
+		],
+		"names": {
+			"en": "Butterfree",
+			"ja": "バタフリー"
+		},
+		"descriptions": {
+			"en": "In battle, it flaps its wings at high speed to release highly toxic dust into the air.",
+			"ja": "花のミツが大好物。わずかな花粉で花畑の場所を探し出すことができる。"
+		}
+	},
+	{
+		"name": "weedle",
+		"url": "https://pokeapi.co/api/v2/pokemon/13/",
+		"id": 13,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/13.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/13.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/13.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/13.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/13.gif"
+		},
+		"types": [
+			{
+				"en": "bug",
+				"ja": "むし"
+			},
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Weedle",
+			"ja": "ビードル"
+		},
+		"descriptions": {
+			"en": "Often found in forests, eating leaves. It has a sharp venomous stinger on its head.",
+			"ja": "森や草地に多く生息。頭の先に５センチぐらいの小さく鋭い毒針を持つ。"
+		}
+	},
+	{
+		"name": "kakuna",
+		"url": "https://pokeapi.co/api/v2/pokemon/14/",
+		"id": 14,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/14.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/14.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/14.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/14.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/14.gif"
+		},
+		"types": [
+			{
+				"en": "bug",
+				"ja": "むし"
+			},
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Kakuna",
+			"ja": "コクーン"
+		},
+		"descriptions": {
+			"en": "Almost incapable of moving, this POKéMON can only harden its shell to protect itself from predators.",
+			"ja": "自分ではほとんど動けないが危ないときは硬くなって身を守っているようだ。"
+		}
+	},
+	{
+		"name": "beedrill",
+		"url": "https://pokeapi.co/api/v2/pokemon/15/",
+		"id": 15,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/15.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/15.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/15.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/15.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/15.gif"
+		},
+		"types": [
+			{
+				"en": "bug",
+				"ja": "むし"
+			},
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Beedrill",
+			"ja": "スピアー"
+		},
+		"descriptions": {
+			"en": "It has three poisonous stingers on its forelegs and its tail. They are used to jab its enemy repeatedly.",
+			"ja": "両手とお尻にある３本の毒針で相手を刺して刺して刺しまくって攻撃する。"
+		}
+	},
+	{
+		"name": "pidgey",
+		"url": "https://pokeapi.co/api/v2/pokemon/16/",
+		"id": 16,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/16.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/16.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/16.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/16.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/16.gif"
+		},
+		"types": [
+			{
+				"en": "normal",
+				"ja": "ノーマル"
+			},
+			{
+				"en": "flying",
+				"ja": "ひこう"
+			}
+		],
+		"names": {
+			"en": "Pidgey",
+			"ja": "ポッポ"
+		},
+		"descriptions": {
+			"en": "A common sight in forests and woods. It flaps its wings at ground level to kick up blinding sand.",
+			"ja": "森や林に多く分布。地上でも激しくはばたいて砂をかけたりする。"
+		}
+	},
+	{
+		"name": "pidgeotto",
+		"url": "https://pokeapi.co/api/v2/pokemon/17/",
+		"id": 17,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/17.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/17.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/17.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/17.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/17.gif"
+		},
+		"types": [
+			{
+				"en": "normal",
+				"ja": "ノーマル"
+			},
+			{
+				"en": "flying",
+				"ja": "ひこう"
+			}
+		],
+		"names": {
+			"en": "Pidgeotto",
+			"ja": "ピジョン"
+		},
+		"descriptions": {
+			"en": "Very protective of its sprawling territorial area, this POKéMON will fiercely peck at any intruder.",
+			"ja": "足のツメが発達している。エサのタマタマをつかんで１００キロ先の巣まで運ぶ。"
+		}
+	},
+	{
+		"name": "pidgeot",
+		"url": "https://pokeapi.co/api/v2/pokemon/18/",
+		"id": 18,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/18.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/18.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/18.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/18.gif"
+		},
+		"types": [
+			{
+				"en": "normal",
+				"ja": "ノーマル"
+			},
+			{
+				"en": "flying",
+				"ja": "ひこう"
+			}
+		],
+		"names": {
+			"en": "Pidgeot",
+			"ja": "ピジョット"
+		},
+		"descriptions": {
+			"en": "When hunting, it skims the surface of water at high speed to pick off unwary prey such as MAGIKARP.",
+			"ja": "エサを探すとき水面すれすれを滑るように飛んでコイキングなどをわしづかみにする。"
+		}
+	},
+	{
+		"name": "rattata",
+		"url": "https://pokeapi.co/api/v2/pokemon/19/",
+		"id": 19,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/19.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/19.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/19.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/19.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/19.gif"
+		},
+		"types": [
+			{
+				"en": "normal",
+				"ja": "ノーマル"
+			}
+		],
+		"names": {
+			"en": "Rattata",
+			"ja": "コラッタ"
+		},
+		"descriptions": {
+			"en": "Bites anything when it attacks. Small and very quick, it is a common sight in many places.",
+			"ja": "食べるものがあるところならどこにだって生息する。１日中エサを探している。"
+		}
+	},
+	{
+		"name": "raticate",
+		"url": "https://pokeapi.co/api/v2/pokemon/20/",
+		"id": 20,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/20.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/20.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/20.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/20.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/20.gif"
+		},
+		"types": [
+			{
+				"en": "normal",
+				"ja": "ノーマル"
+			}
+		],
+		"names": {
+			"en": "Raticate",
+			"ja": "ラッタ"
+		},
+		"descriptions": {
+			"en": "It uses its whis­ kers to maintain its balance. It apparently slows down if they are cut off.",
+			"ja": "伸び続ける前歯を削るため硬いものをかじる習性。ブロック塀もかじって壊す。"
+		}
+	},
+	{
+		"name": "spearow",
+		"url": "https://pokeapi.co/api/v2/pokemon/21/",
+		"id": 21,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/21.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/21.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/21.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/21.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/21.gif"
+		},
+		"types": [
+			{
+				"en": "normal",
+				"ja": "ノーマル"
+			},
+			{
+				"en": "flying",
+				"ja": "ひこう"
+			}
+		],
+		"names": {
+			"en": "Spearow",
+			"ja": "オニスズメ"
+		},
+		"descriptions": {
+			"en": "It flaps its small wings busily to fly. Using its beak, it searches in grass for prey.",
+			"ja": "自分のテリトリーを守るため短い羽をはばたかせて忙しく飛び回っている。"
+		}
+	},
+	{
+		"name": "fearow",
+		"url": "https://pokeapi.co/api/v2/pokemon/22/",
+		"id": 22,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/22.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/22.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/22.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/22.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/22.gif"
+		},
+		"types": [
+			{
+				"en": "normal",
+				"ja": "ノーマル"
+			},
+			{
+				"en": "flying",
+				"ja": "ひこう"
+			}
+		],
+		"names": {
+			"en": "Fearow",
+			"ja": "オニドリル"
+		},
+		"descriptions": {
+			"en": "With its huge and magnificent wings, it can keep aloft without ever having to land for rest.",
+			"ja": "大きな翼で大空を飛び続けることができる。１回も降りなくても平気だ。"
+		}
+	},
+	{
+		"name": "ekans",
+		"url": "https://pokeapi.co/api/v2/pokemon/23/",
+		"id": 23,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/23.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/23.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/23.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/23.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/23.gif"
+		},
+		"types": [
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Ekans",
+			"ja": "アーボ"
+		},
+		"descriptions": {
+			"en": "Moves silently and stealthily. Eats the eggs of birds, such as PIDGEY and SPEAROW, whole.",
+			"ja": "育つほどにどんどん長くなる。そして夜中は木の枝にグルグルと絡まって休む。"
+		}
+	},
+	{
+		"name": "arbok",
+		"url": "https://pokeapi.co/api/v2/pokemon/24/",
+		"id": 24,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/24.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/24.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/24.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/24.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/24.gif"
+		},
+		"types": [
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Arbok",
+			"ja": "アーボック"
+		},
+		"descriptions": {
+			"en": "It is rumored that the ferocious warning markings on its belly differ from area to area.",
+			"ja": "お腹の模様が怖い顔に見える。弱い敵はその模様を見ただけで逃げ出してしまう。"
+		}
+	},
+	{
+		"name": "pikachu",
+		"url": "https://pokeapi.co/api/v2/pokemon/25/",
+		"id": 25,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/25.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/25.gif"
+		},
+		"types": [
+			{
+				"en": "electric",
+				"ja": "でんき"
+			}
+		],
+		"names": {
+			"en": "Pikachu",
+			"ja": "ピカチュウ"
+		},
+		"descriptions": {
+			"en": "When several of these POKéMON gather, their electricity could build and cause lightning storms.",
+			"ja": "尻尾を立ててまわりの様子を探っているとときどき雷が尻尾に落ちてくる。"
+		}
+	},
+	{
+		"name": "raichu",
+		"url": "https://pokeapi.co/api/v2/pokemon/26/",
+		"id": 26,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/26.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/26.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/26.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/26.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/26.gif"
+		},
+		"types": [
+			{
+				"en": "electric",
+				"ja": "でんき"
+			}
+		],
+		"names": {
+			"en": "Raichu",
+			"ja": "ライチュウ"
+		},
+		"descriptions": {
+			"en": "Its long tail serves as a ground to protect itself from its own high-voltage power.",
+			"ja": "電気がたまってくると筋肉が刺激されいつもより攻撃的になってしまう。"
+		}
+	},
+	{
+		"name": "sandshrew",
+		"url": "https://pokeapi.co/api/v2/pokemon/27/",
+		"id": 27,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/27.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/27.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/27.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/27.gif"
+		},
+		"types": [
+			{
+				"en": "ground",
+				"ja": "じめん"
+			}
+		],
+		"names": {
+			"en": "Sandshrew",
+			"ja": "サンド"
+		},
+		"descriptions": {
+			"en": "Burrows deep underground in arid locations far from water. It only emerges to hunt for food.",
+			"ja": "地面に穴を掘って住む。自分に危険が迫るとまるくなって身を守る。"
+		}
+	},
+	{
+		"name": "sandslash",
+		"url": "https://pokeapi.co/api/v2/pokemon/28/",
+		"id": 28,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/28.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/28.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/28.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/28.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/28.gif"
+		},
+		"types": [
+			{
+				"en": "ground",
+				"ja": "じめん"
+			}
+		],
+		"names": {
+			"en": "Sandslash",
+			"ja": "サンドパン"
+		},
+		"descriptions": {
+			"en": "Curls up into a spiny ball when threatened. It can roll while curled up to attack or escape.",
+			"ja": "すごい勢いで地面を掘るとトゲやツメが折れてしまうが次の日には生えそろっている。"
+		}
+	},
+	{
+		"name": "nidoran-f",
+		"url": "https://pokeapi.co/api/v2/pokemon/29/",
+		"id": 29,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/29.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/29.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/29.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/29.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/29.gif"
+		},
+		"types": [
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Nidoran♀",
+			"ja": "ニドラン♀"
+		},
+		"descriptions": {
+			"en": "Although small, its venomous barbs render this POKéMON dangerous. The female has smaller horns.",
+			"ja": "体は小さくても毒針を持つため注意が必要だ。メスのほうがツノが小さい。"
+		}
+	},
+	{
+		"name": "nidorina",
+		"url": "https://pokeapi.co/api/v2/pokemon/30/",
+		"id": 30,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/30.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/30.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/30.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/30.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/30.gif"
+		},
+		"types": [
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Nidorina",
+			"ja": "ニドリーナ"
+		},
+		"descriptions": {
+			"en": "The female's horn develops slowly. Prefers physical attacks such as clawing and biting.",
+			"ja": "メスなので性格は温厚。口から出す超音波は相手をまどわす力がある。"
+		}
+	},
+	{
+		"name": "nidoqueen",
+		"url": "https://pokeapi.co/api/v2/pokemon/31/",
+		"id": 31,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/31.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/31.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/31.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/31.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/31.gif"
+		},
+		"types": [
+			{
+				"en": "poison",
+				"ja": "どく"
+			},
+			{
+				"en": "ground",
+				"ja": "じめん"
+			}
+		],
+		"names": {
+			"en": "Nidoqueen",
+			"ja": "ニドクイン"
+		},
+		"descriptions": {
+			"en": "Its hard scales provide strong protection. It uses its hefty bulk to execute powerful moves.",
+			"ja": "ウロコで覆われた頑丈な体で巣穴の入り口をふさぎ敵から子供たちを守る。"
+		}
+	},
+	{
+		"name": "nidoran-m",
+		"url": "https://pokeapi.co/api/v2/pokemon/32/",
+		"id": 32,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/32.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/32.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/32.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/32.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/32.gif"
+		},
+		"types": [
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Nidoran♂",
+			"ja": "ニドラン♂"
+		},
+		"descriptions": {
+			"en": "Stiffens its ears to sense danger. The larger its horns, the more powerful its secreted venom.",
+			"ja": "草むらの上に耳だけ出してまわりの気配を探る。猛毒のツノで身を守る。"
+		}
+	},
+	{
+		"name": "nidorino",
+		"url": "https://pokeapi.co/api/v2/pokemon/33/",
+		"id": 33,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/33.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/33.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/33.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/33.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/33.gif"
+		},
+		"types": [
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Nidorino",
+			"ja": "ニドリーノ"
+		},
+		"descriptions": {
+			"en": "An aggressive POKéMON that is quick to attack. The horn on its head secretes a powerful venom.",
+			"ja": "発達した耳を立ててまわりの気配を探る。なにかあるとすぐに飛びかかる。"
+		}
+	},
+	{
+		"name": "nidoking",
+		"url": "https://pokeapi.co/api/v2/pokemon/34/",
+		"id": 34,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/34.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/34.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/34.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/34.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/34.gif"
+		},
+		"types": [
+			{
+				"en": "poison",
+				"ja": "どく"
+			},
+			{
+				"en": "ground",
+				"ja": "じめん"
+			}
+		],
+		"names": {
+			"en": "Nidoking",
+			"ja": "ニドキング"
+		},
+		"descriptions": {
+			"en": "It uses its powerful tail in battle to smash, constrict, then break the prey's bones.",
+			"ja": "石のように硬い皮膚と長く伸びたツノが特徴。ツノには毒もあるので注意。"
+		}
+	},
+	{
+		"name": "clefairy",
+		"url": "https://pokeapi.co/api/v2/pokemon/35/",
+		"id": 35,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/35.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/35.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/35.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/35.gif"
+		},
+		"types": [
+			{
+				"en": "fairy",
+				"ja": "フェアリー"
+			}
+		],
+		"names": {
+			"en": "Clefairy",
+			"ja": "ピッピ"
+		},
+		"descriptions": {
+			"en": "Its magical and cute appeal has many admirers. It is rare and found only in certain areas.",
+			"ja": "満月の夜ピッピが集まってダンスを踊る様子を見ると幸せになれると言われている。"
+		}
+	},
+	{
+		"name": "clefable",
+		"url": "https://pokeapi.co/api/v2/pokemon/36/",
+		"id": 36,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/36.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/36.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/36.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/36.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/36.gif"
+		},
+		"types": [
+			{
+				"en": "fairy",
+				"ja": "フェアリー"
+			}
+		],
+		"names": {
+			"en": "Clefable",
+			"ja": "ピクシー"
+		},
+		"descriptions": {
+			"en": "A timid fairy POKéMON that is rarely seen. It will run and hide the moment it senses people.",
+			"ja": "１キロ先で落ちた針の音も聞き分ける優れた耳を持つ。静かな山奥に住んでいる。"
+		}
+	},
+	{
+		"name": "vulpix",
+		"url": "https://pokeapi.co/api/v2/pokemon/37/",
+		"id": 37,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/37.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/37.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/37.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/37.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/37.gif"
+		},
+		"types": [
+			{
+				"en": "fire",
+				"ja": "ほのお"
+			}
+		],
+		"names": {
+			"en": "Vulpix",
+			"ja": "ロコン"
+		},
+		"descriptions": {
+			"en": "At the time of birth, it has just one tail. The tail splits from its tip as it grows older.",
+			"ja": "生まれたとき尻尾は真っ白で１本しかない。育つとやがて先が分かれて尻尾が増える。"
+		}
+	},
+	{
+		"name": "ninetales",
+		"url": "https://pokeapi.co/api/v2/pokemon/38/",
+		"id": 38,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/38.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/38.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/38.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/38.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/38.gif"
+		},
+		"types": [
+			{
+				"en": "fire",
+				"ja": "ほのお"
+			}
+		],
+		"names": {
+			"en": "Ninetales",
+			"ja": "キュウコン"
+		},
+		"descriptions": {
+			"en": "Very smart and very vengeful. Grabbing one of its many tails could result in a 1000-year curse.",
+			"ja": "黄金に輝く体毛と９本の長い尻尾を持つ。１０００年は生きると言われる。"
+		}
+	},
+	{
+		"name": "jigglypuff",
+		"url": "https://pokeapi.co/api/v2/pokemon/39/",
+		"id": 39,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/39.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/39.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/39.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/39.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/39.gif"
+		},
+		"types": [
+			{
+				"en": "normal",
+				"ja": "ノーマル"
+			},
+			{
+				"en": "fairy",
+				"ja": "フェアリー"
+			}
+		],
+		"names": {
+			"en": "Jigglypuff",
+			"ja": "プリン"
+		},
+		"descriptions": {
+			"en": "When its huge eyes light up, it sings a mysteriously soothing melody that lulls its enemies to sleep.",
+			"ja": "まるくて大きい瞳で誘いこみ心地よい歌を歌い相手を眠らせる。"
+		}
+	},
+	{
+		"name": "wigglytuff",
+		"url": "https://pokeapi.co/api/v2/pokemon/40/",
+		"id": 40,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/40.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/40.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/40.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/40.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/40.gif"
+		},
+		"types": [
+			{
+				"en": "normal",
+				"ja": "ノーマル"
+			},
+			{
+				"en": "fairy",
+				"ja": "フェアリー"
+			}
+		],
+		"names": {
+			"en": "Wigglytuff",
+			"ja": "プクリン"
+		},
+		"descriptions": {
+			"en": "The body is soft and rubbery. When angered, it will suck in air and inflate itself to an enormous size.",
+			"ja": "２匹寄り添いあうとお互いの毛皮が気持ち良すぎて離れられなくなってしまう。"
+		}
+	},
+	{
+		"name": "zubat",
+		"url": "https://pokeapi.co/api/v2/pokemon/41/",
+		"id": 41,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/41.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/41.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/41.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/41.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/41.gif"
+		},
+		"types": [
+			{
+				"en": "poison",
+				"ja": "どく"
+			},
+			{
+				"en": "flying",
+				"ja": "ひこう"
+			}
+		],
+		"names": {
+			"en": "Zubat",
+			"ja": "ズバット"
+		},
+		"descriptions": {
+			"en": "Forms colonies in perpetually dark places. Uses ultrasonic waves to identify and approach targets.",
+			"ja": "口から出す超音波で両目がなくてもまわりの障害物を察知できる。"
+		}
+	},
+	{
+		"name": "golbat",
+		"url": "https://pokeapi.co/api/v2/pokemon/42/",
+		"id": 42,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/42.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/42.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/42.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/42.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/42.gif"
+		},
+		"types": [
+			{
+				"en": "poison",
+				"ja": "どく"
+			},
+			{
+				"en": "flying",
+				"ja": "ひこう"
+			}
+		],
+		"names": {
+			"en": "Golbat",
+			"ja": "ゴルバット"
+		},
+		"descriptions": {
+			"en": "Once it strikes, it will not stop draining energy from the victim even if it gets too heavy to fly.",
+			"ja": "かみついたら最後。死ぬほど血を吸いまくるので重たくなって自分で飛べなくなることもある。"
+		}
+	},
+	{
+		"name": "oddish",
+		"url": "https://pokeapi.co/api/v2/pokemon/43/",
+		"id": 43,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/43.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/43.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/43.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/43.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/43.gif"
+		},
+		"types": [
+			{
+				"en": "grass",
+				"ja": "くさ"
+			},
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Oddish",
+			"ja": "ナゾノクサ"
+		},
+		"descriptions": {
+			"en": "During the day, it keeps its face buried in the ground. At night, it wanders around sowing its seeds.",
+			"ja": "昼間は太陽を避けるため冷たい地面に潜っている。月の光を浴びて育つ。"
+		}
+	},
+	{
+		"name": "gloom",
+		"url": "https://pokeapi.co/api/v2/pokemon/44/",
+		"id": 44,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/44.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/44.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/44.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/44.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/44.gif"
+		},
+		"types": [
+			{
+				"en": "grass",
+				"ja": "くさ"
+			},
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Gloom",
+			"ja": "クサイハナ"
+		},
+		"descriptions": {
+			"en": "The fluid that oozes from its mouth isn't drool. It is a nectar that is used to attract prey.",
+			"ja": "猛烈なクサさ！それなのに１０００人に１人ぐらいこれを好んでかぐ人がいる。"
+		}
+	},
+	{
+		"name": "vileplume",
+		"url": "https://pokeapi.co/api/v2/pokemon/45/",
+		"id": 45,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/45.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/45.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/45.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/45.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/45.gif"
+		},
+		"types": [
+			{
+				"en": "grass",
+				"ja": "くさ"
+			},
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Vileplume",
+			"ja": "ラフレシア"
+		},
+		"descriptions": {
+			"en": "It has the world’s largest petals. With every step, the petals shake out heavy clouds of toxic pollen.",
+			"ja": "世界一大きな花びらは歩くたびに揺れて大量の毒花粉をばらまいてしまう。"
+		}
+	},
+	{
+		"name": "paras",
+		"url": "https://pokeapi.co/api/v2/pokemon/46/",
+		"id": 46,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/46.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/46.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/46.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/46.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/46.gif"
+		},
+		"types": [
+			{
+				"en": "bug",
+				"ja": "むし"
+			},
+			{
+				"en": "grass",
+				"ja": "くさ"
+			}
+		],
+		"names": {
+			"en": "Paras",
+			"ja": "パラス"
+		},
+		"descriptions": {
+			"en": "Burrows to suck tree roots. The mushrooms on its back grow by draw­ ing nutrients from the bug host.",
+			"ja": "虫の背中に生えているのは冬虫夏草というキノコ。育つとキノコも大きくなる。"
+		}
+	},
+	{
+		"name": "parasect",
+		"url": "https://pokeapi.co/api/v2/pokemon/47/",
+		"id": 47,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/47.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/47.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/47.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/47.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/47.gif"
+		},
+		"types": [
+			{
+				"en": "bug",
+				"ja": "むし"
+			},
+			{
+				"en": "grass",
+				"ja": "くさ"
+			}
+		],
+		"names": {
+			"en": "Parasect",
+			"ja": "パラセクト"
+		},
+		"descriptions": {
+			"en": "A host-parasite pair in which the parasite mushroom has taken over the host bug. Prefers damp places.",
+			"ja": "体よりも大きなキノコがパラセクトを操っている。毒の胞子をばらまく。"
+		}
+	},
+	{
+		"name": "venonat",
+		"url": "https://pokeapi.co/api/v2/pokemon/48/",
+		"id": 48,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/48.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/48.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/48.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/48.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/48.gif"
+		},
+		"types": [
+			{
+				"en": "bug",
+				"ja": "むし"
+			},
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Venonat",
+			"ja": "コンパン"
+		},
+		"descriptions": {
+			"en": "Lives in the shadows of tall trees where it eats insects. It is attracted by light at night.",
+			"ja": "小さな目がたくさん集まって大きな目になっている。夜になると明かりに集まる。"
+		}
+	},
+	{
+		"name": "venomoth",
+		"url": "https://pokeapi.co/api/v2/pokemon/49/",
+		"id": 49,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/49.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/49.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/49.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/49.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/49.gif"
+		},
+		"types": [
+			{
+				"en": "bug",
+				"ja": "むし"
+			},
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Venomoth",
+			"ja": "モルフォン"
+		},
+		"descriptions": {
+			"en": "The dustlike scales covering its wings are color-coded to indicate the kinds of poison it has.",
+			"ja": "ばらまかれたりんぷんに触れると体の感覚がおかしくなってまっすぐ立っていられなくなる。"
+		}
+	},
+	{
+		"name": "diglett",
+		"url": "https://pokeapi.co/api/v2/pokemon/50/",
+		"id": 50,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/50.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/50.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/50.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/50.gif"
+		},
+		"types": [
+			{
+				"en": "ground",
+				"ja": "じめん"
+			}
+		],
+		"names": {
+			"en": "Diglett",
+			"ja": "ディグダ"
+		},
+		"descriptions": {
+			"en": "Lives about one yard underground where it feeds on plant roots. It sometimes appears above ground.",
+			"ja": "地下１メートルくらいを掘りすすみ木の根っこなどをかじって生きる。たまに地上に顔を出す。"
+		}
+	},
+	{
+		"name": "dugtrio",
+		"url": "https://pokeapi.co/api/v2/pokemon/51/",
+		"id": 51,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/51.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/51.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/51.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/51.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/51.gif"
+		},
+		"types": [
+			{
+				"en": "ground",
+				"ja": "じめん"
+			}
+		],
+		"names": {
+			"en": "Dugtrio",
+			"ja": "ダグトリオ"
+		},
+		"descriptions": {
+			"en": "A team of DIGLETT triplets. It triggers huge earthquakes by burrowing 60 miles underground.",
+			"ja": "地中を掘りすすんで相手が油断しているところを別の場所から攻撃する。"
+		}
+	},
+	{
+		"name": "meowth",
+		"url": "https://pokeapi.co/api/v2/pokemon/52/",
+		"id": 52,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/52.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/52.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/52.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/52.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/52.gif"
+		},
+		"types": [
+			{
+				"en": "normal",
+				"ja": "ノーマル"
+			}
+		],
+		"names": {
+			"en": "Meowth",
+			"ja": "ニャース"
+		},
+		"descriptions": {
+			"en": "It washes its face regularly to keep the coin on its forehead spotless. It doesn’t get along with Galarian Meowth.",
+			"ja": "夜中に行動する習性。キラキラ光るものを見つけると負けないくらい瞳が輝く。"
+		}
+	},
+	{
+		"name": "persian",
+		"url": "https://pokeapi.co/api/v2/pokemon/53/",
+		"id": 53,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/53.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/53.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/53.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/53.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/53.gif"
+		},
+		"types": [
+			{
+				"en": "normal",
+				"ja": "ノーマル"
+			}
+		],
+		"names": {
+			"en": "Persian",
+			"ja": "ペルシアン"
+		},
+		"descriptions": {
+			"en": "Although its fur has many admirers, it is tough to raise as a pet because of its fickle meanness.",
+			"ja": "毛並みが美しくペットにしたがる人も多いがすぐひっかいたりするので手強いぞ。"
+		}
+	},
+	{
+		"name": "psyduck",
+		"url": "https://pokeapi.co/api/v2/pokemon/54/",
+		"id": 54,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/54.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/54.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/54.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/54.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/54.gif"
+		},
+		"types": [
+			{
+				"en": "water",
+				"ja": "みず"
+			}
+		],
+		"names": {
+			"en": "Psyduck",
+			"ja": "コダック"
+		},
+		"descriptions": {
+			"en": "While lulling its enemies with its vacant look, this wily POKéMON will use psychokinetic powers.",
+			"ja": "いつも頭痛に悩まされている。この頭痛が激しくなると不思議な力を使いはじめる。"
+		}
+	},
+	{
+		"name": "golduck",
+		"url": "https://pokeapi.co/api/v2/pokemon/55/",
+		"id": 55,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/55.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/55.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/55.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/55.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/55.gif"
+		},
+		"types": [
+			{
+				"en": "water",
+				"ja": "みず"
+			}
+		],
+		"names": {
+			"en": "Golduck",
+			"ja": "ゴルダック"
+		},
+		"descriptions": {
+			"en": "Often seen swim­ ming elegantly by lake shores. It is often mistaken for the Japanese monster, Kappa.",
+			"ja": "夕暮れ水辺に姿をみせる。額があやしく光るとき神通力を使いこなすという。"
+		}
+	},
+	{
+		"name": "mankey",
+		"url": "https://pokeapi.co/api/v2/pokemon/56/",
+		"id": 56,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/56.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/56.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/56.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/56.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/56.gif"
+		},
+		"types": [
+			{
+				"en": "fighting",
+				"ja": "かくとう"
+			}
+		],
+		"names": {
+			"en": "Mankey",
+			"ja": "マンキー"
+		},
+		"descriptions": {
+			"en": "Extremely quick to anger. It could be docile one moment then thrashing away the next instant.",
+			"ja": "意味もなく怒って暴れ出すと仲間の区別もつかなくなるので近寄るのは非常に危険だ。"
+		}
+	},
+	{
+		"name": "primeape",
+		"url": "https://pokeapi.co/api/v2/pokemon/57/",
+		"id": 57,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/57.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/57.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/57.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/57.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/57.gif"
+		},
+		"types": [
+			{
+				"en": "fighting",
+				"ja": "かくとう"
+			}
+		],
+		"names": {
+			"en": "Primeape",
+			"ja": "オコリザル"
+		},
+		"descriptions": {
+			"en": "Always furious and tenacious to boot. It will not abandon chasing its quarry until it is caught.",
+			"ja": "まわりにだれもいないときだけは怒るのをやめている。しかしそれを見るのは難しい。"
+		}
+	},
+	{
+		"name": "growlithe",
+		"url": "https://pokeapi.co/api/v2/pokemon/58/",
+		"id": 58,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/58.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/58.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/58.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/58.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/58.gif"
+		},
+		"types": [
+			{
+				"en": "fire",
+				"ja": "ほのお"
+			}
+		],
+		"names": {
+			"en": "Growlithe",
+			"ja": "ガーディ"
+		},
+		"descriptions": {
+			"en": "Very protective of its territory. It will bark and bite to repel intruders from its space.",
+			"ja": "人懐こく誠実な性格。敵にはほえてかみつき追い払おうとする。"
+		}
+	},
+	{
+		"name": "arcanine",
+		"url": "https://pokeapi.co/api/v2/pokemon/59/",
+		"id": 59,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/59.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/59.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/59.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/59.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/59.gif"
+		},
+		"types": [
+			{
+				"en": "fire",
+				"ja": "ほのお"
+			}
+		],
+		"names": {
+			"en": "Arcanine",
+			"ja": "ウインディ"
+		},
+		"descriptions": {
+			"en": "A POKéMON that has been admired since the past for its beauty. It runs agilely as if on wings.",
+			"ja": "昔から多くの人を虜にした美しいポケモン。飛ぶように軽やかに走る。"
+		}
+	},
+	{
+		"name": "poliwag",
+		"url": "https://pokeapi.co/api/v2/pokemon/60/",
+		"id": 60,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/60.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/60.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/60.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/60.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/60.gif"
+		},
+		"types": [
+			{
+				"en": "water",
+				"ja": "みず"
+			}
+		],
+		"names": {
+			"en": "Poliwag",
+			"ja": "ニョロモ"
+		},
+		"descriptions": {
+			"en": "Its newly grown legs prevent it from running. It appears to prefer swimming than trying to stand.",
+			"ja": "スベスベした黒い皮膚は薄く湿っている。内臓の一部が透けて渦巻状に見える。"
+		}
+	},
+	{
+		"name": "poliwhirl",
+		"url": "https://pokeapi.co/api/v2/pokemon/61/",
+		"id": 61,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/61.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/61.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/61.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/61.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/61.gif"
+		},
+		"types": [
+			{
+				"en": "water",
+				"ja": "みず"
+			}
+		],
+		"names": {
+			"en": "Poliwhirl",
+			"ja": "ニョロゾ"
+		},
+		"descriptions": {
+			"en": "Capable of living in or out of water. When out of water, it sweats to keep its body slimy.",
+			"ja": "陸でも水中でも暮らせる。地上ではいつも汗をかき皮膚をぬめぬめさせている。"
+		}
+	},
+	{
+		"name": "poliwrath",
+		"url": "https://pokeapi.co/api/v2/pokemon/62/",
+		"id": 62,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/62.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/62.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/62.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/62.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/62.gif"
+		},
+		"types": [
+			{
+				"en": "water",
+				"ja": "みず"
+			},
+			{
+				"en": "fighting",
+				"ja": "かくとう"
+			}
+		],
+		"names": {
+			"en": "Poliwrath",
+			"ja": "ニョロボン"
+		},
+		"descriptions": {
+			"en": "An adept swimmer at both the front crawl and breast stroke. Easily overtakes the best human swimmers.",
+			"ja": "強靭な筋肉を持つ。太平洋を休むことなく泳ぎ続けることができるのだ。"
+		}
+	},
+	{
+		"name": "abra",
+		"url": "https://pokeapi.co/api/v2/pokemon/63/",
+		"id": 63,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/63.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/63.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/63.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/63.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/63.gif"
+		},
+		"types": [
+			{
+				"en": "psychic",
+				"ja": "エスパー"
+			}
+		],
+		"names": {
+			"en": "Abra",
+			"ja": "ケーシィ"
+		},
+		"descriptions": {
+			"en": "Using its ability to read minds, it will identify impending danger and TELEPORT to safety.",
+			"ja": "１日１８時間は寝ている。眠ってるあいだでもさまざまな超能力を使う。"
+		}
+	},
+	{
+		"name": "kadabra",
+		"url": "https://pokeapi.co/api/v2/pokemon/64/",
+		"id": 64,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/64.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/64.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/64.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/64.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/64.gif"
+		},
+		"types": [
+			{
+				"en": "psychic",
+				"ja": "エスパー"
+			}
+		],
+		"names": {
+			"en": "Kadabra",
+			"ja": "ユンゲラー"
+		},
+		"descriptions": {
+			"en": "It emits special alpha waves from its body that induce headaches just by being close by.",
+			"ja": "超能力を発揮すると強いアルファ波を出して精密機械を壊してしまう。"
+		}
+	},
+	{
+		"name": "alakazam",
+		"url": "https://pokeapi.co/api/v2/pokemon/65/",
+		"id": 65,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/65.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/65.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/65.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/65.gif"
+		},
+		"types": [
+			{
+				"en": "psychic",
+				"ja": "エスパー"
+			}
+		],
+		"names": {
+			"en": "Alakazam",
+			"ja": "フーディン"
+		},
+		"descriptions": {
+			"en": "Its brain can out­ perform a super­ computer. Its intelligence quotient is said to be 5,000.",
+			"ja": "脳細胞はいつも分裂して死ぬまで増え続けるのであらゆることを覚えておける。"
+		}
+	},
+	{
+		"name": "machop",
+		"url": "https://pokeapi.co/api/v2/pokemon/66/",
+		"id": 66,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/66.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/66.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/66.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/66.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/66.gif"
+		},
+		"types": [
+			{
+				"en": "fighting",
+				"ja": "かくとう"
+			}
+		],
+		"names": {
+			"en": "Machop",
+			"ja": "ワンリキー"
+		},
+		"descriptions": {
+			"en": "Loves to build its muscles. It trains in all styles of martial arts to become even stronger.",
+			"ja": "ゴローンを何度も上げ下ろしして全身の筋肉を鍛える。あらゆる格闘技を使う。"
+		}
+	},
+	{
+		"name": "machoke",
+		"url": "https://pokeapi.co/api/v2/pokemon/67/",
+		"id": 67,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/67.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/67.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/67.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/67.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/67.gif"
+		},
+		"types": [
+			{
+				"en": "fighting",
+				"ja": "かくとう"
+			}
+		],
+		"names": {
+			"en": "Machoke",
+			"ja": "ゴーリキー"
+		},
+		"descriptions": {
+			"en": "Its muscular body is so powerful, it must wear a power save belt to be able to regulate its motions.",
+			"ja": "すごく強靭な肉体なのでパワーセーブベルトをつけて強さを制御している。"
+		}
+	},
+	{
+		"name": "machamp",
+		"url": "https://pokeapi.co/api/v2/pokemon/68/",
+		"id": 68,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/68.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/68.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/68.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/68.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/68.gif"
+		},
+		"types": [
+			{
+				"en": "fighting",
+				"ja": "かくとう"
+			}
+		],
+		"names": {
+			"en": "Machamp",
+			"ja": "カイリキー"
+		},
+		"descriptions": {
+			"en": "Using its heavy muscles, it throws powerful punches that can send the victim clear over the horizon.",
+			"ja": "発達した４本の腕は２秒間に１０００発のパンチを繰り出すことができる。"
+		}
+	},
+	{
+		"name": "bellsprout",
+		"url": "https://pokeapi.co/api/v2/pokemon/69/",
+		"id": 69,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/69.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/69.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/69.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/69.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/69.gif"
+		},
+		"types": [
+			{
+				"en": "grass",
+				"ja": "くさ"
+			},
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Bellsprout",
+			"ja": "マダツボミ"
+		},
+		"descriptions": {
+			"en": "A carnivorous POKéMON that traps and eats bugs. It uses its root feet to soak up needed moisture.",
+			"ja": "ひょろっとした体つきだが獲物を捕らえるときの動きは目にもとまらないほど素早い。"
+		}
+	},
+	{
+		"name": "weepinbell",
+		"url": "https://pokeapi.co/api/v2/pokemon/70/",
+		"id": 70,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/70.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/70.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/70.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/70.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/70.gif"
+		},
+		"types": [
+			{
+				"en": "grass",
+				"ja": "くさ"
+			},
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Weepinbell",
+			"ja": "ウツドン"
+		},
+		"descriptions": {
+			"en": "It spits out POISONPOWDER to immobilize the enemy and then finishes it with a spray of ACID.",
+			"ja": "葉っぱの部分はカッターになって相手を切り裂く。口からはなんでも溶かす液体を吐く。"
+		}
+	},
+	{
+		"name": "victreebel",
+		"url": "https://pokeapi.co/api/v2/pokemon/71/",
+		"id": 71,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/71.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/71.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/71.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/71.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/71.gif"
+		},
+		"types": [
+			{
+				"en": "grass",
+				"ja": "くさ"
+			},
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Victreebel",
+			"ja": "ウツボット"
+		},
+		"descriptions": {
+			"en": "Said to live in huge colonies deep in jungles, although no one has ever returned from there.",
+			"ja": "ジャングルの奥地にウツボットばかりいる地帯があって行ったら２度と帰ってこれない。"
+		}
+	},
+	{
+		"name": "tentacool",
+		"url": "https://pokeapi.co/api/v2/pokemon/72/",
+		"id": 72,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/72.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/72.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/72.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/72.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/72.gif"
+		},
+		"types": [
+			{
+				"en": "water",
+				"ja": "みず"
+			},
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Tentacool",
+			"ja": "メノクラゲ"
+		},
+		"descriptions": {
+			"en": "Drifts in shallow seas. Anglers who hook them by accident are often punished by its stinging acid.",
+			"ja": "体のほとんどが水分。水晶のような目玉から不思議なビームを発射する。"
+		}
+	},
+	{
+		"name": "tentacruel",
+		"url": "https://pokeapi.co/api/v2/pokemon/73/",
+		"id": 73,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/73.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/73.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/73.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/73.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/73.gif"
+		},
+		"types": [
+			{
+				"en": "water",
+				"ja": "みず"
+			},
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Tentacruel",
+			"ja": "ドククラゲ"
+		},
+		"descriptions": {
+			"en": "The tentacles are normally kept short. On hunts, they are extended to ensnare and immobilize prey.",
+			"ja": "触手は普段短くて獲物を刺すときに長く伸びて絡みつくのだ。"
+		}
+	},
+	{
+		"name": "geodude",
+		"url": "https://pokeapi.co/api/v2/pokemon/74/",
+		"id": 74,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/74.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/74.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/74.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/74.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/74.gif"
+		},
+		"types": [
+			{
+				"en": "rock",
+				"ja": "いわ"
+			},
+			{
+				"en": "ground",
+				"ja": "じめん"
+			}
+		],
+		"names": {
+			"en": "Geodude",
+			"ja": "イシツブテ"
+		},
+		"descriptions": {
+			"en": "Found in fields and mountains. Mistaking them for boulders, people often step or trip on them.",
+			"ja": "草原や山に生息する。石ころに似ていて気がつかず踏んだりつまずいたりしてしまう。"
+		}
+	},
+	{
+		"name": "graveler",
+		"url": "https://pokeapi.co/api/v2/pokemon/75/",
+		"id": 75,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/75.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/75.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/75.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/75.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/75.gif"
+		},
+		"types": [
+			{
+				"en": "rock",
+				"ja": "いわ"
+			},
+			{
+				"en": "ground",
+				"ja": "じめん"
+			}
+		],
+		"names": {
+			"en": "Graveler",
+			"ja": "ゴローン"
+		},
+		"descriptions": {
+			"en": "Rolls down slopes to move. It rolls over any obstacle without slowing or changing its direction.",
+			"ja": "山から転がり落ちるとき体のあちこちが取れても気にしない豪快な性格。"
+		}
+	},
+	{
+		"name": "golem",
+		"url": "https://pokeapi.co/api/v2/pokemon/76/",
+		"id": 76,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/76.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/76.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/76.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/76.gif"
+		},
+		"types": [
+			{
+				"en": "rock",
+				"ja": "いわ"
+			},
+			{
+				"en": "ground",
+				"ja": "じめん"
+			}
+		],
+		"names": {
+			"en": "Golem",
+			"ja": "ゴローニャ"
+		},
+		"descriptions": {
+			"en": "Its boulder-like body is extremely hard. It can easily withstand dynamite blasts without damage.",
+			"ja": "山頂からふもとまで続く溝はゴローニャが転がり落ちる通り道なので要注意。"
+		}
+	},
+	{
+		"name": "ponyta",
+		"url": "https://pokeapi.co/api/v2/pokemon/77/",
+		"id": 77,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/77.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/77.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/77.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/77.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/77.gif"
+		},
+		"types": [
+			{
+				"en": "fire",
+				"ja": "ほのお"
+			}
+		],
+		"names": {
+			"en": "Ponyta",
+			"ja": "ポニータ"
+		},
+		"descriptions": {
+			"en": "Its hooves are 10 times harder than diamonds. It can trample anything completely flat in little time.",
+			"ja": "生まれたばかりでは立つのがやっと。だが走るほどに足腰は鍛えられて速度が増していく。"
+		}
+	},
+	{
+		"name": "rapidash",
+		"url": "https://pokeapi.co/api/v2/pokemon/78/",
+		"id": 78,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/78.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/78.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/78.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/78.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/78.gif"
+		},
+		"types": [
+			{
+				"en": "fire",
+				"ja": "ほのお"
+			}
+		],
+		"names": {
+			"en": "Rapidash",
+			"ja": "ギャロップ"
+		},
+		"descriptions": {
+			"en": "Very competitive, this POKéMON will chase anything that moves fast in the hopes of racing it.",
+			"ja": "速く動く物体を見ると競争したくなり猛烈なスピードで追いかけはじめる。"
+		}
+	},
+	{
+		"name": "slowpoke",
+		"url": "https://pokeapi.co/api/v2/pokemon/79/",
+		"id": 79,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/79.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/79.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/79.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/79.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/79.gif"
+		},
+		"types": [
+			{
+				"en": "water",
+				"ja": "みず"
+			},
+			{
+				"en": "psychic",
+				"ja": "エスパー"
+			}
+		],
+		"names": {
+			"en": "Slowpoke",
+			"ja": "ヤドン"
+		},
+		"descriptions": {
+			"en": "Incredibly slow and dopey. It takes 5 seconds for it to feel pain when under attack.",
+			"ja": "いつもボーッとしていてなにを考えているかわからない。尻尾でエサを釣るのが得意。"
+		}
+	},
+	{
+		"name": "slowbro",
+		"url": "https://pokeapi.co/api/v2/pokemon/80/",
+		"id": 80,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/80.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/80.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/80.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/80.gif"
+		},
+		"types": [
+			{
+				"en": "water",
+				"ja": "みず"
+			},
+			{
+				"en": "psychic",
+				"ja": "エスパー"
+			}
+		],
+		"names": {
+			"en": "Slowbro",
+			"ja": "ヤドラン"
+		},
+		"descriptions": {
+			"en": "The SHELLDER that is latched onto SLOWPOKE's tail is said to feed on the host's left over scraps.",
+			"ja": "くっついているシェルダーは尻尾からにじみ出るうま味が欲しくてずっと離れない。"
+		}
+	},
+	{
+		"name": "magnemite",
+		"url": "https://pokeapi.co/api/v2/pokemon/81/",
+		"id": 81,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/81.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/81.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/81.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/81.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/81.gif"
+		},
+		"types": [
+			{
+				"en": "electric",
+				"ja": "でんき"
+			},
+			{
+				"en": "steel",
+				"ja": "はがね"
+			}
+		],
+		"names": {
+			"en": "Magnemite",
+			"ja": "コイル"
+		},
+		"descriptions": {
+			"en": "Uses anti-gravity to stay suspended. Appears without warning and uses THUNDER WAVE and similar moves.",
+			"ja": "左右のユニットから重力をさえぎる力を出すので空中に浮かべる。"
+		}
+	},
+	{
+		"name": "magneton",
+		"url": "https://pokeapi.co/api/v2/pokemon/82/",
+		"id": 82,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/82.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/82.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/82.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/82.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/82.gif"
+		},
+		"types": [
+			{
+				"en": "electric",
+				"ja": "でんき"
+			},
+			{
+				"en": "steel",
+				"ja": "はがね"
+			}
+		],
+		"names": {
+			"en": "Magneton",
+			"ja": "レアコイル"
+		},
+		"descriptions": {
+			"en": "Formed by several MAGNEMITEs linked together. They frequently appear when sunspots flare up.",
+			"ja": "複数のコイルが連結して強力な磁力線と高電圧を放射する。"
+		}
+	},
+	{
+		"name": "farfetchd",
+		"url": "https://pokeapi.co/api/v2/pokemon/83/",
+		"id": 83,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/83.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/83.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/83.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/83.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/83.gif"
+		},
+		"types": [
+			{
+				"en": "normal",
+				"ja": "ノーマル"
+			},
+			{
+				"en": "flying",
+				"ja": "ひこう"
+			}
+		],
+		"names": {
+			"en": "Farfetch’d",
+			"ja": "カモネギ"
+		},
+		"descriptions": {
+			"en": "The sprig of green onions it holds is its weapon. It is used much like a metal sword.",
+			"ja": "持っている茎は大切な武器でもあり刀を振るようにいろんなものを切ることができる。"
+		}
+	},
+	{
+		"name": "doduo",
+		"url": "https://pokeapi.co/api/v2/pokemon/84/",
+		"id": 84,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/84.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/84.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/84.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/84.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/84.gif"
+		},
+		"types": [
+			{
+				"en": "normal",
+				"ja": "ノーマル"
+			},
+			{
+				"en": "flying",
+				"ja": "ひこう"
+			}
+		],
+		"names": {
+			"en": "Doduo",
+			"ja": "ドードー"
+		},
+		"descriptions": {
+			"en": "A bird that makes up for its poor flying with its fast foot speed. Leaves giant footprints.",
+			"ja": "突然変異で見つかった２つの頭を持つポケモン。時速１００キロで走る。"
+		}
+	},
+	{
+		"name": "dodrio",
+		"url": "https://pokeapi.co/api/v2/pokemon/85/",
+		"id": 85,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/85.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/85.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/85.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/85.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/85.gif"
+		},
+		"types": [
+			{
+				"en": "normal",
+				"ja": "ノーマル"
+			},
+			{
+				"en": "flying",
+				"ja": "ひこう"
+			}
+		],
+		"names": {
+			"en": "Dodrio",
+			"ja": "ドードリオ"
+		},
+		"descriptions": {
+			"en": "Uses its three brains to execute complex plans. While two heads sleep, one head stays awake.",
+			"ja": "３つの頭が見ている前でわずかでもすきを見せるとクチバシで激しくつつかれる。"
+		}
+	},
+	{
+		"name": "seel",
+		"url": "https://pokeapi.co/api/v2/pokemon/86/",
+		"id": 86,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/86.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/86.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/86.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/86.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/86.gif"
+		},
+		"types": [
+			{
+				"en": "water",
+				"ja": "みず"
+			}
+		],
+		"names": {
+			"en": "Seel",
+			"ja": "パウワウ"
+		},
+		"descriptions": {
+			"en": "The protruding horn on its head is very hard. It is used for bashing through thick ice.",
+			"ja": "氷山で暮らすポケモン。頭のとがったでっぱりで氷を割って海を泳ぐ。"
+		}
+	},
+	{
+		"name": "dewgong",
+		"url": "https://pokeapi.co/api/v2/pokemon/87/",
+		"id": 87,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/87.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/87.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/87.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/87.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/87.gif"
+		},
+		"types": [
+			{
+				"en": "water",
+				"ja": "みず"
+			},
+			{
+				"en": "ice",
+				"ja": "こおり"
+			}
+		],
+		"names": {
+			"en": "Dewgong",
+			"ja": "ジュゴン"
+		},
+		"descriptions": {
+			"en": "Stores thermal energy in its body. Swims at a steady 8 knots even in intensely cold waters.",
+			"ja": "全身が真っ白な毛で覆われている。寒さに強くむしろ寒いほど元気になる。"
+		}
+	},
+	{
+		"name": "grimer",
+		"url": "https://pokeapi.co/api/v2/pokemon/88/",
+		"id": 88,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/88.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/88.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/88.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/88.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/88.gif"
+		},
+		"types": [
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Grimer",
+			"ja": "ベトベター"
+		},
+		"descriptions": {
+			"en": "Appears in filthy areas. Thrives by sucking up polluted sludge that is pumped out of factories.",
+			"ja": "月からのエックス線を浴びたヘドロがベトベターに変化した。汚いものが大好物。"
+		}
+	},
+	{
+		"name": "muk",
+		"url": "https://pokeapi.co/api/v2/pokemon/89/",
+		"id": 89,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/89.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/89.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/89.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/89.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/89.gif"
+		},
+		"types": [
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Muk",
+			"ja": "ベトベトン"
+		},
+		"descriptions": {
+			"en": "Thickly covered with a filthy, vile sludge. It is so toxic, even its footprints contain poison.",
+			"ja": "ヘドロがたまるくさい場所を好んで集まってくるのであたりはいっそうくさくなる。"
+		}
+	},
+	{
+		"name": "shellder",
+		"url": "https://pokeapi.co/api/v2/pokemon/90/",
+		"id": 90,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/90.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/90.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/90.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/90.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/90.gif"
+		},
+		"types": [
+			{
+				"en": "water",
+				"ja": "みず"
+			}
+		],
+		"names": {
+			"en": "Shellder",
+			"ja": "シェルダー"
+		},
+		"descriptions": {
+			"en": "Its hard shell repels any kind of attack. It is vulnerable only when its shell is open.",
+			"ja": "硬い殻はどんな攻撃も跳ね返す。開いたときに中を攻撃されると弱い。"
+		}
+	},
+	{
+		"name": "cloyster",
+		"url": "https://pokeapi.co/api/v2/pokemon/91/",
+		"id": 91,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/91.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/91.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/91.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/91.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/91.gif"
+		},
+		"types": [
+			{
+				"en": "water",
+				"ja": "みず"
+			},
+			{
+				"en": "ice",
+				"ja": "こおり"
+			}
+		],
+		"names": {
+			"en": "Cloyster",
+			"ja": "パルシェン"
+		},
+		"descriptions": {
+			"en": "When attacked, it launches its horns in quick volleys. Its innards have never been seen.",
+			"ja": "潮の流れが激しい海に生息しているパルシェンの殻のトゲは大きく鋭い。"
+		}
+	},
+	{
+		"name": "gastly",
+		"url": "https://pokeapi.co/api/v2/pokemon/92/",
+		"id": 92,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/92.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/92.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/92.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/92.gif"
+		},
+		"types": [
+			{
+				"en": "ghost",
+				"ja": "ゴースト"
+			},
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Gastly",
+			"ja": "ゴース"
+		},
+		"descriptions": {
+			"en": "Almost invisible, this gaseous POKéMON cloaks the target and puts it to sleep without notice.",
+			"ja": "ガスでできた薄い体はどんな大きさの相手も包みこみ息の根を止める。"
+		}
+	},
+	{
+		"name": "haunter",
+		"url": "https://pokeapi.co/api/v2/pokemon/93/",
+		"id": 93,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/93.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/93.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/93.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/93.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/93.gif"
+		},
+		"types": [
+			{
+				"en": "ghost",
+				"ja": "ゴースト"
+			},
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Haunter",
+			"ja": "ゴースト"
+		},
+		"descriptions": {
+			"en": "Because of its ability to slip through block walls, it is said to be from an­ other dimension.",
+			"ja": "暗闇でだれもいないのに見られているような気がしたらそこにゴーストがいるのだ。"
+		}
+	},
+	{
+		"name": "gengar",
+		"url": "https://pokeapi.co/api/v2/pokemon/94/",
+		"id": 94,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/94.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/94.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/94.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/94.gif"
+		},
+		"types": [
+			{
+				"en": "ghost",
+				"ja": "ゴースト"
+			},
+			{
+				"en": "poison",
+				"ja": "どく"
+			}
+		],
+		"names": {
+			"en": "Gengar",
+			"ja": "ゲンガー"
+		},
+		"descriptions": {
+			"en": "Under a full moon, this POKéMON likes to mimic the shadows of people and laugh at their fright.",
+			"ja": "物陰に姿を隠す。ゲンガーの潜んでいる部屋は温度が５度下がるといわれる。"
+		}
+	},
+	{
+		"name": "onix",
+		"url": "https://pokeapi.co/api/v2/pokemon/95/",
+		"id": 95,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/95.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/95.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/95.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/95.gif"
+		},
+		"types": [
+			{
+				"en": "rock",
+				"ja": "いわ"
+			},
+			{
+				"en": "ground",
+				"ja": "じめん"
+			}
+		],
+		"names": {
+			"en": "Onix",
+			"ja": "イワーク"
+		},
+		"descriptions": {
+			"en": "As it grows, the stone portions of its body harden to become similar to a diamond, but colored black.",
+			"ja": "地中をものすごい勢いで掘りすすみエサを探す。通った跡はディグダの住処になる。"
+		}
+	},
+	{
+		"name": "drowzee",
+		"url": "https://pokeapi.co/api/v2/pokemon/96/",
+		"id": 96,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/96.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/96.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/96.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/96.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/96.gif"
+		},
+		"types": [
+			{
+				"en": "psychic",
+				"ja": "エスパー"
+			}
+		],
+		"names": {
+			"en": "Drowzee",
+			"ja": "スリープ"
+		},
+		"descriptions": {
+			"en": "Puts enemies to sleep then eats their dreams. Occasionally gets sick from eating bad dreams.",
+			"ja": "眠らせては夢を食べるが悪い夢ばかり食べてるとお腹を壊すことがあるらしい。"
+		}
+	},
+	{
+		"name": "hypno",
+		"url": "https://pokeapi.co/api/v2/pokemon/97/",
+		"id": 97,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/97.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/97.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/97.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/97.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/97.gif"
+		},
+		"types": [
+			{
+				"en": "psychic",
+				"ja": "エスパー"
+			}
+		],
+		"names": {
+			"en": "Hypno",
+			"ja": "スリーパー"
+		},
+		"descriptions": {
+			"en": "When it locks eyes with an enemy, it will use a mix of PSI moves such as HYPNOSIS and CONFUSION.",
+			"ja": "振り子のようなものを持ち歩く。子供に催眠術をかけてどこかへ連れ去る事件があった。"
+		}
+	},
+	{
+		"name": "krabby",
+		"url": "https://pokeapi.co/api/v2/pokemon/98/",
+		"id": 98,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/98.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/98.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/98.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/98.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/98.gif"
+		},
+		"types": [
+			{
+				"en": "water",
+				"ja": "みず"
+			}
+		],
+		"names": {
+			"en": "Krabby",
+			"ja": "クラブ"
+		},
+		"descriptions": {
+			"en": "Its pincers are not only powerful weapons, they are used for balance when walking sideways.",
+			"ja": "危険が迫ると口から吐き出す泡で全身を包んで体を大きくみせようとする。"
+		}
+	},
+	{
+		"name": "kingler",
+		"url": "https://pokeapi.co/api/v2/pokemon/99/",
+		"id": 99,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/99.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/99.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/99.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/99.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/99.gif"
+		},
+		"types": [
+			{
+				"en": "water",
+				"ja": "みず"
+			}
+		],
+		"names": {
+			"en": "Kingler",
+			"ja": "キングラー"
+		},
+		"descriptions": {
+			"en": "The large pincer has 10000 hp of crushing power. However, its huge size makes it unwieldy to use.",
+			"ja": "硬いハサミは１万馬力のパワーを持っているが大きすぎて動きが鈍い。"
+		}
+	},
+	{
+		"name": "voltorb",
+		"url": "https://pokeapi.co/api/v2/pokemon/100/",
+		"id": 100,
+		"sprites": {
+			"default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/100.png",
+			"artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/100.png",
+			"front": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/100.png",
+			"back": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/100.png",
+			"gif": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/100.gif"
+		},
+		"types": [
+			{
+				"en": "electric",
+				"ja": "でんき"
+			}
+		],
+		"names": {
+			"en": "Voltorb",
+			"ja": "ビリリダマ"
+		},
+		"descriptions": {
+			"en": "Usually found in power plants. Easily mistaken for a POKé BALL, they have zapped many people.",
+			"ja": "モンスターボールが売り出されたのと同じ時期に発見された。なにか関係があるといわれる。"
+		}
+	}
+]

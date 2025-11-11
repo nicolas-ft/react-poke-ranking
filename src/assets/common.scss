@@ -1,0 +1,150 @@
+@use "reset.scss" as *;
+
+@import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@100;300;400;500;700;800;900&display=swap');
+
+
+:root {
+	--mix: color-mix(in oklch, yellow, red);
+	--pokeBlue: #316eb6;
+	--pokeYellow: #ffca01;
+	--pokeDarkBlue: #1e366b;
+	--blue: #204076;
+	--white: #FFFFFF;
+	--blue100: #DCF1F8;
+	--blue150: #CCEFFA;
+	--blue200: #94DFF7;
+	--blue400: #0068B7;
+	--blue500: #004898;
+	--bluegreen: #DAF5F3;
+	--pink100: #FFEDF5;
+	--pink150: #FBD8E7;
+	--pink200: #F4B4D0;
+	--pink300: #EF7EB8;
+	--yellow100: #FFF4D6;
+	--yellow200: #F8D41B;
+	--red: #E6002D;
+	--grey: #D3D3D3;
+	--yellow: #FFF100;
+	--purple: #7751B0;
+	--purple100: #F3EFFF;
+	--modalOverlay: color(from var(--blue400) srgb r g b / 0.9);
+	// --modalOverlay: color(from var(--mix) srgb r g b / 0.5);
+	--blankModalOverlay: color(from #f5f3f2 srgb r g b / 0.9);
+	--defaultBg: #F5F3F2;
+	--bgBlue: #dcf1f8;
+	--bgYellow: #fff4d6;
+	--bgPink: #ffedf5;
+	--innerMaxWidth: 1024px;
+	@include common-value(--innerInlinePadding, 15);
+}
+
+
+html.has-modal,
+html.has-navi {
+	overflow: hidden;
+	body {
+		touch-action: none;
+	}
+}
+
+body {
+	min-height: 100svh;
+	background-color: var(--pokeBlue);
+  font-family: "M PLUS Rounded 1c", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+
+	> main {
+		min-height: 100svh;
+		display: grid;
+		grid-template-rows: auto 1fr auto;
+		
+		> header {
+			z-index: 20;
+			position: sticky;
+			left: 0;
+			top: 0;
+			// height: 50px;
+		}
+
+		> article {
+			display: grid;
+			position: relative;
+			z-index: 10;
+			width: 100%;
+			padding-inline: var(--innerInlinePadding);
+			max-width: var(--innerMaxWidth);
+			// max-width: 375px;
+			margin-inline: auto;
+			@include common-value(padding-bottom, 20);
+
+			> section {
+				width: 100%;
+				padding-inline: var(--innerInlinePadding);
+				background-color: var(--defaultBg);
+				@include common-value(padding-block, 40);
+				@include common-value(border-radius, 30);
+
+				> h1 {
+					font-weight: 700;
+					text-align: center;
+					color: var(--pokeYellow);
+					font-family: sans-serif;
+					paint-order: stroke fill;
+					-webkit-text-stroke: var(--strokeWidth) var(--pokeBlue);
+					filter: drop-shadow(var(--dropX) var(--dropY) 0 var(--pokeDarkBlue));
+					@include common-value(font-size, 30);
+					@include common-value(--dropX, -1);
+					@include common-value(--dropY, 2);
+					@include common-value(--strokeWidth, 8);
+					@include common-value(margin-bottom, 15);
+				}
+
+			}
+			> section + section {
+				// margin-top: 30px;
+				@include common-value(margin-top, 30);
+			}
+			
+
+		}
+
+		> footer {
+			z-index: 20;
+		}
+
+		> .modal {
+			z-index: 30;
+		}
+	}
+}
+
+
+
+
+
+
+.pokeTitle {
+	font-weight: 700;
+	text-align: center;
+	color: var(--pokeYellow);
+	font-family: sans-serif;
+	paint-order: stroke fill;
+	-webkit-text-stroke: var(--strokeWidth) var(--pokeBlue);
+	filter: drop-shadow(var(--dropX) var(--dropY) 0 var(--pokeDarkBlue));
+	@include common-value(font-size, 26);
+	@include common-value(--dropX, -1);
+	@include common-value(--dropY, 2);
+	@include common-value(--strokeWidth, 6);
+}
+
+
+nav a.active {
+	pointer-events: none;
+	color: inherit;
+	text-decoration: none;
+}
+
+button[disabled]{
+	pointer-events: none;
+}

@@ -1,0 +1,77 @@
+.list{
+	display: grid;
+	min-width: 0;
+	grid-template-columns: repeat(auto-fill, minmax(min(140px, 100%), 1fr));
+	gap: 5px;
+	padding: 10px 20px;
+	grid-auto-flow: dense;
+	@include common-value(gap, 5);
+
+}
+.card{
+	border: solid var(--border-width) var(--pokeBlue);
+	display: flex;
+	flex-wrap: wrap;
+	flex-direction: column;
+	align-items: stretch;
+	overflow: hidden;
+  --inner-radius: 10px;
+  --padding: 5px;
+  --border-width: 2px;
+  --outer-radius: calc(var(--inner-radius) + var(--padding));
+  border-radius: var(--outer-radius);
+	padding: var(--padding);
+	background-color: white;
+
+	picture {
+		width: 96px;
+		margin-inline: auto;
+		img {
+			width: 100%;
+			// transform: scaleX(-1);
+			image-rendering: pixelated;
+		}
+	}
+	.hidden {
+		opacity: 0.05;
+		filter: brightness(0);
+	}
+
+	.card-desc {
+		flex: 1 1 auto;
+		display: flex;
+		background-color: var(--pokeYellow);
+		text-align: center;
+		align-items: center;
+		justify-content: center;
+		flex-direction: column;
+		border-radius: var(--inner-radius);
+		div {
+			width: 100%;
+			display: flex;
+			padding: 10px;
+			text-align: center;
+			align-items: center;
+			justify-content: center;
+			flex-direction: column;
+			gap: 5px;
+		}
+		small {
+			font-size: 12px;
+			line-height: 1;
+		}
+		p{
+			display: block;
+			width: 100%;
+		}
+		button {
+			background: white;
+			border-radius: 100vh;
+			padding: 2px 5px;
+			font-size: 12px;
+			width: 100%;
+			text-align: center;
+			display: block;
+		}
+	}
+}
